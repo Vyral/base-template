@@ -14,6 +14,8 @@ use_youtube_image: false
 youtube_alternate_image: /uploads/should-i-sell-my-home-during-the-holidays-2.png
 youtube_code:
 ---
+![](/uploads/should-i-sell-my-home-during-the-holidays-2.png){: width="1280" height="720"}
+
 {% include youtube.html %}
 
 {% include excerpt.html %}
